@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var valor = parseFloat(prompt("Digite o valor: "));
+        var valorpg = parseFloat(prompt("Digite o valorpg: "));
+        var troco = valorpg - valor
+
+         document.write("valor da compra: " + valor + "<br>");
+
+         document.write("valor do troco: " + troco + "<br>");
+
+         if (troco > 99) {
+            document.write("O troco sera com nota de 100");
+         }
+         if(troco > 10 , troco < 100) {
+            document.write("O troco sera com nota de 10");
+         }
+         if (troco < 10) {
+            document.write("O troco sera com nota de 1");
+         }
+    </script>
+</body>
+</html>
